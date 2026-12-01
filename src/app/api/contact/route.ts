@@ -1,5 +1,12 @@
 import { NextResponse } from "next/server";
 import { RECIPIENTS, isMailConfigured, sendMail, escapeHtml } from "@/lib/mail";
+import {
+  allowedByRateLimit,
+  clientIp,
+  filledByHuman,
+  hasValidOrigin,
+  looksSuspicious,
+} from "@/lib/spam";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -21,11 +28,20 @@ export async function POST(req: Request) {
       subject = "",
       message = "",
       botField = "",
+      openedAt = 0,
     } = body ?? {};
 
-    // Honeypot: pretend success for bots that fill the hidden field.
-    if (botField) {
+    // Duidelijke bots krijgen "gelukt" terug, maar er gaat geen mail uit:
+    // verborgen veld ingevuld, niet vanaf onze eigen site, of te snel verstuurd.
+    if (botField || !hasValidOrigin(req) || !filledByHuman(openedAt)) {
       return NextResponse.json({ ok: true });
+    }
+
+    if (!allowedByRateLimit(clientIp(req))) {
+      return NextResponse.json(
+        { ok: false, error: "Te veel berichten. Probeer het later opnieuw." },
+        { status: 429 },
+      );
     }
 
     if (!name || !email || !message) {
@@ -79,7 +95,7 @@ export async function POST(req: Request) {
     await sendMail({
       to: RECIPIENTS,
       replyTo: `${String(name).replace(/["<>]/g, "")} <${email}>`,
-      subject: `Contactformulier — ${subjectLabel} (${name})`,
+      subject: `${looksSuspicious({ name, company, message }) ? "[Verdacht] " : ""}Contactformulier — ${subjectLabel} (${name})`,
       text,
       html,
     });
