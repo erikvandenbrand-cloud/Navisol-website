@@ -13,6 +13,8 @@ export default function ContactPage() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState(false);
   const [botField, setBotField] = useState("");
+  // Tijdstip waarop het formulier openging; de server wijst te snelle bots af.
+  const [openedAt] = useState(() => Date.now());
 
   const [form, setForm] = useState({
     name: "",
@@ -31,7 +33,7 @@ export default function ContactPage() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, botField }),
+        body: JSON.stringify({ ...form, botField, openedAt }),
       });
       if (!res.ok) throw new Error(String(res.status));
       setSubmitted(true);
