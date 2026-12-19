@@ -292,7 +292,7 @@ export const content: Record<Lang, Dict> = {
         },
         {
           title: "Certificering",
-          body: "ES-TRIN, CE, technische documentatie en afstemming met keuringspartijen.",
+          body: "Alle boten worden gecertificeerd: met CE, of met een zwaardere certificering zoals ES-TRIN of Lloyd's, afhankelijk van het vaargebied. Wij zorgen voor de technische documentatie en de afstemming met de keuringsinstantie.",
         },
       ],
       techStatement: "Niet alleen technisch mogelijk, maar ook dagelijks betrouwbaar.",
@@ -300,7 +300,7 @@ export const content: Record<Lang, Dict> = {
       customLabel: "Voor eigenaren",
       customTitle: "Jachtbouw op maat",
       customBody:
-        "Volledig op maat gebouwde aluminium jachten tot circa 15 meter — van ontwerp en engineering tot een compleet interieur en oplevering.",
+        "Volledig op maat gebouwde aluminium jachten tot circa 20 meter — van ontwerp en engineering tot een compleet interieur en oplevering.",
       customCta: "Bekijk het traject",
       customImage: IMG.editorial1,
       partnerLabel: "Voor botenmerken",
@@ -370,7 +370,7 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "Voor eigenaren",
       heroTitle: "Jachtbouw op maat",
       heroLead:
-        "Complete aluminium jachten tot circa 15 meter, inclusief interieur. Van eerste lijn tot proefvaart — bij Navisol komt alles samen.",
+        "Complete aluminium boten op maat tot circa 20 meter, inclusief interieur. Van eerste schets tot proefvaart komt alles bij Navisol samen.",
       heroImage: IMG.editorial1,
       introTitle: "Jouw jacht, van A tot Z",
       introBody:
@@ -658,7 +658,7 @@ export const content: Record<Lang, Dict> = {
         },
         {
           title: "Certification",
-          body: "ES-TRIN, CE, technical documentation and coordination with inspection bodies.",
+          body: "Every boat is certified: CE, or a heavier certification such as ES-TRIN or Lloyd's, depending on where the customer sails. We handle the technical documentation and coordination with the notified body.",
         },
       ],
       techStatement: "Not just technically possible, but dependable every day.",
@@ -666,7 +666,7 @@ export const content: Record<Lang, Dict> = {
       customLabel: "For owners",
       customTitle: "Custom Yacht Building",
       customBody:
-        "Fully bespoke aluminium yachts up to around 15 metres — from design and engineering to a complete interior and handover.",
+        "Fully bespoke aluminium yachts up to around 20 metres — from design and engineering to a complete interior and handover.",
       customCta: "See the journey",
       customImage: IMG.editorial1,
       partnerLabel: "For boat brands",
@@ -736,7 +736,7 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "For owners",
       heroTitle: "Custom Yacht Building",
       heroLead:
-        "Complete aluminium yachts up to around 15 metres, interior included. From first line to sea trial — at Navisol it all comes together.",
+        "Complete custom aluminium boats up to around 20 metres, interior included. From first sketch to sea trial, it all comes together at Navisol.",
       heroImage: IMG.editorial1,
       introTitle: "Your yacht, from A to Z",
       introBody:
