@@ -256,10 +256,10 @@ export const content: Record<Lang, Dict> = {
       langName: "Nederlands",
     },
     home: {
-      heroEyebrow: "Aluminium jachtbouw · Elburg, Nederland",
-      heroTitle: "Van eerste schets tot varend schip.",
+      heroEyebrow: "Aluminium boten op maat · Elburg, Nederland",
+      heroTitle: "From sketch to sea.",
       heroLead:
-        "Navisol ontwerpt en bouwt aluminium jachten op maat — en is de vaste ontwikkel- en bouwpartner voor botenmerken. Alles onder één dak.",
+        "Navisol ontwerpt en bouwt complete aluminium boten op maat, van eerste schets tot varend schip.",
       scroll: "Ontdek",
       heroImage: IMG.heroPhoto,
       heroImages: [
@@ -363,7 +363,7 @@ export const content: Record<Lang, Dict> = {
       quoteAuthor: "Navisol",
       ctaTitle: "Laten we kennismaken",
       ctaBody:
-        "Een eigen jacht voor ogen, of op zoek naar een bouwpartner voor jouw merk? We denken graag met je mee.",
+        "Een boot op maat voor ogen? We denken graag met je mee.",
       ctaButton: "Neem contact op",
     },
     custom: {
@@ -539,14 +539,14 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "Over Navisol",
       heroTitle: "Een werf met een verhaal",
       heroLead:
-        "Precisie, rust en vakmanschap. Navisol bouwt aluminium jachten en producten waar mensen jarenlang plezier van hebben.",
+        "Precisie, rust en vakmanschap. Navisol bouwt aluminium boten waar mensen jarenlang plezier van hebben.",
       heroImage: IMG.casco3,
       fullImage: IMG.editorialPanorama4,
       storyTitle: "Ons verhaal",
       story: [
-        "Navisol is geworteld in de maritieme wereld. Vanuit Elburg ontwerpen en bouwen we aluminium jachten op maat en werken we als ontwikkel- en bouwpartner voor botenmerken.",
+        "Navisol is geworteld in de maritieme wereld. Vanuit Elburg ontwerpen en bouwen we complete aluminium boten op maat, van eerste schets tot varend schip.",
         "Wat ons kenmerkt is de combinatie van technische precisie en Nederlands vakmanschap. Ontwerp, engineering en bouw komen samen onder één dak, waardoor we volledige grip houden op kwaliteit, planning en communicatie.",
-        "We bouwen niet in aantallen, maar in schepen die blijven. Elk project is een samenwerking — of het nu een eigen jacht is of een product voor jouw merk.",
+        "We bouwen niet in aantallen, maar in schepen die blijven. Elk project is een samenwerking met de eigenaar.",
       ],
       valuesEyebrow: "Waar we voor staan",
       values: [
@@ -574,7 +574,7 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "Contact",
       heroTitle: "Laten we kennismaken",
       heroLead:
-        "Een eigen jacht voor ogen of op zoek naar een bouwpartner? We horen graag van je.",
+        "Een boot op maat voor ogen? We horen graag van je.",
       infoTitle: "Navisol",
       visit: "Bezoek",
       call: "Bel",
@@ -601,7 +601,7 @@ export const content: Record<Lang, Dict> = {
     },
     footer: {
       tagline:
-        "Aluminium jachtbouw op maat en ontwikkel- & bouwpartner voor botenmerken. Gevestigd in Elburg, Nederland.",
+        "Navisol ontwerpt en bouwt complete aluminium boten op maat, van eerste schets tot varend schip. Gevestigd in Elburg, Nederland.",
       explore: "Ontdek",
       contact: "Contact",
       rights: "Alle rechten voorbehouden.",
@@ -622,10 +622,10 @@ export const content: Record<Lang, Dict> = {
       langName: "English",
     },
     home: {
-      heroEyebrow: "Aluminium yacht building · Elburg, The Netherlands",
-      heroTitle: "From first sketch to sailing vessel.",
+      heroEyebrow: "Custom aluminium boats · Elburg, The Netherlands",
+      heroTitle: "From sketch to sea.",
       heroLead:
-        "Navisol designs and builds bespoke aluminium yachts — and is the trusted development and build partner for boat brands. Everything under one roof.",
+        "Custom aluminium boats, designed and built in Elburg, the Netherlands.",
       scroll: "Discover",
       heroImage: IMG.heroPhoto,
       heroImages: [
@@ -729,7 +729,7 @@ export const content: Record<Lang, Dict> = {
       quoteAuthor: "Navisol",
       ctaTitle: "Let's talk",
       ctaBody:
-        "Dreaming of your own yacht, or looking for a build partner for your brand? We'd love to think along with you.",
+        "Dreaming of a boat of your own? We'd love to think along with you.",
       ctaButton: "Get in touch",
     },
     custom: {
@@ -905,14 +905,14 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "About Navisol",
       heroTitle: "A yard with a story",
       heroLead:
-        "Precision, calm and craftsmanship. Navisol builds aluminium yachts and products people enjoy for years.",
+        "Precision, calm and craftsmanship. Navisol builds aluminium boats people enjoy for years.",
       heroImage: IMG.casco3,
       fullImage: IMG.editorialPanorama4,
       storyTitle: "Our story",
       story: [
-        "Navisol is rooted in the maritime world. From Elburg we design and build bespoke aluminium yachts and work as a development and build partner for boat brands.",
+        "Navisol is rooted in the maritime world. From Elburg we design and build complete custom aluminium boats, from first sketch to sailing vessel.",
         "What defines us is the combination of technical precision and Dutch craftsmanship. Design, engineering and construction come together under one roof, giving us full control over quality, planning and communication.",
-        "We don't build in numbers, but in yachts that endure. Every project is a collaboration — whether it's your own yacht or a product for your brand.",
+        "We don't build in numbers, but in yachts that endure. Every project is a collaboration with the owner.",
       ],
       valuesEyebrow: "What we stand for",
       values: [
@@ -937,7 +937,7 @@ export const content: Record<Lang, Dict> = {
       heroEyebrow: "Contact",
       heroTitle: "Let's talk",
       heroLead:
-        "Dreaming of your own yacht or looking for a build partner? We'd love to hear from you.",
+        "Dreaming of a custom boat? We'd love to hear from you.",
       infoTitle: "Navisol",
       visit: "Visit",
       call: "Call",
@@ -964,7 +964,7 @@ export const content: Record<Lang, Dict> = {
     },
     footer: {
       tagline:
-        "Bespoke aluminium yacht building and development & build partner for boat brands. Based in Elburg, The Netherlands.",
+        "Custom aluminium boats, designed and built in Elburg, the Netherlands.",
       explore: "Explore",
       contact: "Contact",
       rights: "All rights reserved.",
