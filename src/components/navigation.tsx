@@ -29,6 +29,15 @@ export function Navigation() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // usePathname() geeft bij het direct openen van een pagina niet altijd het
+  // juiste adres terug (de balk bleef dan op de home doorzichtig met witte
+  // tekst op een lichte achtergrond). Het adres uit de browser is altijd goed.
+  const [browserPath, setBrowserPath] = useState<string | null>(null);
+  useEffect(() => {
+    setBrowserPath(window.location.pathname);
+  }, [pathname]);
+  const path = browserPath ?? pathname;
+
   useEffect(() => {
     setMenuOpen(false);
   }, [pathname]);
@@ -42,7 +51,7 @@ export function Navigation() {
 
   // The homepage now has a light hero, so the nav needs its dark/solid
   // styling from the top there. Other pages still open with a dark hero image.
-  const lightHero = pathname === "/";
+  const lightHero = path === "/";
   const solid = scrolled || menuOpen || lightHero;
 
   return (
@@ -76,7 +85,7 @@ export function Navigation() {
             {/* Desktop links */}
             <div className="hidden items-center gap-8 lg:flex">
               {NAV_LINKS.map((link) => {
-                const active = pathname === link.href;
+                const active = path === link.href;
                 return (
                   <Link
                     key={link.href}
@@ -146,7 +155,7 @@ export function Navigation() {
             <div className="flex h-full flex-col overflow-y-auto px-6 pb-10 pt-28">
               <div className="flex flex-col">
                 {NAV_LINKS.map((link) => {
-                  const active = pathname === link.href;
+                  const active = path === link.href;
                   return (
                     <Link
                       key={link.href}
