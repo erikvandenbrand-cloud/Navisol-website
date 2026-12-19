@@ -80,7 +80,7 @@ export function buildLegacyPages(c: C): Record<string, Page> {
           },
           {
             _type: "pillar",
-            href: "/design-build-partner",
+            href: "/our-work",
             label: bi((d) => d.home.partnerLabel),
             title: bi((d) => d.home.partnerTitle),
             body: bi((d) => d.home.partnerBody),

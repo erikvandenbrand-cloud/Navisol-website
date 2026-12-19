@@ -296,18 +296,18 @@ export const content: Record<Lang, Dict> = {
         },
       ],
       techStatement: "Niet alleen technisch mogelijk, maar ook dagelijks betrouwbaar.",
-      pillarsEyebrow: "Twee manieren om samen te werken",
+      pillarsEyebrow: "Wat we doen",
       customLabel: "Voor eigenaren",
       customTitle: "Jachtbouw op maat",
       customBody:
         "Volledig op maat gebouwde aluminium jachten tot circa 15 meter — van ontwerp en engineering tot een compleet interieur en oplevering.",
       customCta: "Bekijk het traject",
       customImage: IMG.editorial1,
-      partnerLabel: "Voor botenmerken",
-      partnerTitle: "Ontwikkel- & bouwpartner",
+      partnerLabel: "Gebouwd werk",
+      partnerTitle: "Ons werk",
       partnerBody:
-        "Eén verantwoordelijke partij voor merken die willen ontwikkelen en produceren — van slim ontwerp en engineering tot een productieklaar eindproduct.",
-      partnerCta: "Ontdek de samenwerking",
+        "Een selectie uit wat we bouwden, van passagierssloepen tot jachten op maat.",
+      partnerCta: "Bekijk ons werk",
       partnerImage: IMG.eagle28_1,
       editorialEyebrow: "Gebouwd werk",
       editorial: [
@@ -589,7 +589,6 @@ export const content: Record<Lang, Dict> = {
       subject: "Onderwerp",
       subjectOptions: [
         { value: "custom", label: "Jachtbouw op maat" },
-        { value: "partner", label: "Ontwikkel- & bouwpartner" },
         { value: "other", label: "Iets anders" },
       ],
       message: "Bericht",
@@ -662,18 +661,18 @@ export const content: Record<Lang, Dict> = {
         },
       ],
       techStatement: "Not just technically possible, but dependable every day.",
-      pillarsEyebrow: "Two ways to work together",
+      pillarsEyebrow: "What we do",
       customLabel: "For owners",
       customTitle: "Custom Yacht Building",
       customBody:
         "Fully bespoke aluminium yachts up to around 15 metres — from design and engineering to a complete interior and handover.",
       customCta: "See the journey",
       customImage: IMG.editorial1,
-      partnerLabel: "For boat brands",
-      partnerTitle: "Design & Build Partner",
+      partnerLabel: "Built work",
+      partnerTitle: "Our work",
       partnerBody:
-        "One accountable partner for brands that want to develop and produce — from smart design and engineering to a production-ready end product.",
-      partnerCta: "Explore the partnership",
+        "A selection of what we have built, from passenger boats to custom yachts.",
+      partnerCta: "See our work",
       partnerImage: IMG.eagle28_1,
       editorialEyebrow: "Work built",
       editorial: [
@@ -952,7 +951,6 @@ export const content: Record<Lang, Dict> = {
       subject: "Subject",
       subjectOptions: [
         { value: "custom", label: "Custom Yacht Building" },
-        { value: "partner", label: "Design & Build Partner" },
         { value: "other", label: "Something else" },
       ],
       message: "Message",
@@ -977,7 +975,6 @@ export const content: Record<Lang, Dict> = {
 
 export const NAV_LINKS = [
   { href: "/custom-yacht-building", key: "custom" as const },
-  { href: "/design-build-partner", key: "partner" as const },
   { href: "/our-work", key: "work" as const },
   { href: "/about", key: "about" as const },
   { href: "/contact", key: "contact" as const },

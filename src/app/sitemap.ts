@@ -13,7 +13,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const routes = [
     { path: "", priority: 1.0, freq: "monthly" as const },
     { path: "/custom-yacht-building", priority: 0.9, freq: "monthly" as const },
-    { path: "/design-build-partner", priority: 0.9, freq: "monthly" as const },
     { path: "/our-work", priority: 0.85, freq: "monthly" as const },
     { path: "/about", priority: 0.7, freq: "yearly" as const },
     { path: "/contact", priority: 0.7, freq: "yearly" as const },

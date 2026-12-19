@@ -1,6 +1,17 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   allowedDevOrigins: ["*.preview.same-app.com"],
+  // Navisol bouwt zelf; de pagina voor botenmerken is vervallen. Permanente
+  // redirect, zodat de waarde van de oude URL behouden blijft.
+  async redirects() {
+    return [
+      {
+        source: "/design-build-partner",
+        destination: "/custom-yacht-building",
+        permanent: true,
+      },
+    ];
+  },
   images: {
     unoptimized: true,
     domains: [
