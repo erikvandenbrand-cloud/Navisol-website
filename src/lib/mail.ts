@@ -1,7 +1,7 @@
 /** Recipients — override with CONTACT_TO (comma-separated) if needed. */
 export const RECIPIENTS = (
   process.env.CONTACT_TO ??
-  "sales@navisol.nl, info@navisol.nl, erik@navisol.nl"
+  "info@navisol.nl, erik@navisol.nl"
 )
   .split(",")
   .map((s) => s.trim())
